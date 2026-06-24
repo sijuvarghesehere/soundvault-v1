@@ -1,0 +1,8 @@
+{
+"name":"SoundVault",
+"short_name":"SoundVault",
+"display":"standalone",
+"start_url":"./",
+"background_color":"#070b18",
+"theme_color":"#9b4dff"
+}
